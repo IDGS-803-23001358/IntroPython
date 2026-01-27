@@ -1,0 +1,40 @@
+{% extends "layout.html" %}
+{% block contenido %}
+<form method="POST" action="/operasBas">
+<div class "mb-3">
+<label for="n1" class="form-label">Numero1</label>    
+<input type="text " class="form-control" id="n1" name="n1" required>
+</div>  
+<div class="mb-3">
+  <label for="n2" class="form-label">Numero2</label>
+  <input type="text" class="form-control" id="n2" name="n2" required>
+</div>
+    
+label class= "form-label">Selecciona la operación:</label>
+          <div class="form-check">
+   <input class="form-check-input" type="radio" name="operacion" value="sumar" id="sumar" checked>
+   <label class="form-check-label" for="sumar">Sumar</label>
+</div>
+
+<div class="form-check">
+   <input class="form-check-input" type="radio" name="operacion" value="restar" id="restar">
+   <label class="form-check-label" for="restar">Restar</label>
+</div>
+
+<div class="form-check">
+   <input class="form-check-input" type="radio" name="operacion" value="multiplicar" id="multiplicar">
+   <label class="form-check-label" for="multiplicar">Multiplicar</label>
+</div>
+
+<div class="form-check">
+   <input class="form-check-input" type="radio" name="operacion" value="dividir" id="dividir">
+   <label class="form-check-label" for="dividir">Dividir</label>
+</div>
+
+
+<button type="submit" class="btn btn-primary">Calcular</button>
+</form>
+</h1>
+    El resultado es: {{ resultado}}
+</h1>   
+{% endblock %}

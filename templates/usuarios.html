@@ -1,0 +1,36 @@
+{% extends "layout.html" %}
+{% import "macros.html" as macros %}
+
+{% block contenido %}
+<h1>Usuarios</h1>
+
+<form method="POST" action="">
+    {{form.csrf_token}}
+    <input type="hidden" name="csrf_token" value="{{csrf_token()}}">
+<div class "mb-3">
+{{macros.CampoNuevo(form.matricula,class='formcontrol')}}
+</div>    
+<div class "mb-3">
+{{macros.CampoNuevo(form.nombre,class='formcontrol')}}
+</div>   
+<div class "mb-3">
+{{macros.CampoNuevo(form.apaterno,class='formcontrol')}}
+</div>   
+<div class "mb-3">
+{{macros.CampoNuevo(form.amaterno,class='formcontrol')}}
+</div>   
+<div class "mb-3">
+{{macros.CampoNuevo(form.email)}}
+</div>  
+   <button type="submit" class="btn btn-primary">Calcular</button>
+</form>
+
+<h1>Matricula: {{mat}}</h1>
+<h1>Nombre: {{nom}}</h1>
+<h1>Apaterno: {{apa}}</h1>
+<h1>Amaterno: {{ama}}</h1>
+<h1>Correo: {{correo}}</h1>
+{% endblock %}
+
+
+  
